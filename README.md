@@ -6,7 +6,7 @@
   <img src="https://readme-typing-svg.herokuapp.com?size=22&duration=3000&color=58A6FF&center=true&vCenter=true&width=600&lines=Full+Stack+Web+Developer;MERN+Stack+Developer;Open+Source+Contributor;Passionate+about+System+Design;Always+learning+new+things+✨" />
 </p>
 
----
+----
 
 ## 💫 **About Me**
 - 💻 Full Stack Software Engineer passionate about building scalable, high-performance applications and solving real-world problems.
